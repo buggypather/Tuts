@@ -1,50 +1,39 @@
-# Article site (GitHub Pages + Just the Docs)
+# Tuts
 
-This folder is a ready-to-publish website. Each article is its own page, grouped in a sidebar menu with collapsible sections and a search box.
+Practical guides on databases, Termux, Android and Shizuku, written while learning and tested on real devices. Each guide is a page on the site, with a menu and a search box:
 
-## Before you upload
+**Read it at [buggypather.github.io/Tuts](https://buggypather.github.io/Tuts/)**
 
-Open `_config.yml` and replace the placeholders:
+## Databases
 
-- `YOUR-SITE-TITLE`: the name shown at the top of every page (also in `index.md`).
-- `YOUR-USERNAME`: your GitHub username.
-- `YOUR-REPO-NAME`: the repository name you pick below. If you name the repository `YOUR-USERNAME.github.io`, set `baseurl: ""` instead.
+1. [SQLite vs PostgreSQL vs MariaDB](https://buggypather.github.io/Tuts/databases/sqlite-postgres-mariadb-compared.html): which one to pick for what.
+2. [Putting an API in front of PostgreSQL](https://buggypather.github.io/Tuts/databases/postgres-api-options.html)
+3. [MariaDB + Adminer on Android with Termux](https://buggypather.github.io/Tuts/databases/termux-mariadb-adminer-guide.html)
+4. [Your first 10 SQL queries](https://buggypather.github.io/Tuts/databases/first-10-sql-queries.html)
+5. [JOINs explained with one example](https://buggypather.github.io/Tuts/databases/joins-explained.html)
+6. [Backing up and restoring a database](https://buggypather.github.io/Tuts/databases/backup-and-restore.html)
+7. [SQLite in Termux in 5 minutes](https://buggypather.github.io/Tuts/databases/sqlite-in-termux.html)
 
-## Publish it
+## Android
 
-1. On GitHub, create a new **public** repository (for example `articles`). Don't add a README there; this folder has one.
-2. Upload the files:
-   - **In the browser:** open the new repository, choose **Add file > Upload files**, drag in everything inside this folder (keep the `databases`, `android` and `termux-scripts` folders), then **Commit changes**. Note: `.gitignore` is a hidden file; it's optional, so skip it if your file picker hides it.
-   - **With git:** in this folder run
-     ```
-     git init
-     git add .
-     git commit -m "First version of the site"
-     git branch -M main
-     git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
-     git push -u origin main
-     ```
-3. In the repository, open **Settings > Pages**. Under **Build and deployment**, set **Source** to **Deploy from a branch**, pick branch **main** and folder **/ (root)**, then **Save**.
-4. Wait a minute or two. The **Actions** tab shows the build; when it's green, **Settings > Pages** shows the address, usually `https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/`.
+1. [Viewing app folders on newer Android without root](https://buggypather.github.io/Tuts/android/android-app-data-without-root.html)
+2. [Putting apps into split screen from your own Android app](https://buggypather.github.io/Tuts/android/android-split-screen-from-your-app.html)
+3. [Developer options worth knowing](https://buggypather.github.io/Tuts/android/developer-options-worth-knowing.html)
+4. [ADB basics](https://buggypather.github.io/Tuts/android/adb-basics.html)
 
-## Add a new article later
+## Termux
 
-1. Write it as a Markdown file (`.md`) and put it in the folder of its section, for example `databases/`.
-2. Add this block at the very top of the file:
-   ```
-   ---
-   title: "Short name for the menu"
-   parent: Databases
-   nav_order: 4
-   ---
-   ```
-   `parent` must match the section's title exactly (`Databases`, `Android`, `Termux` or `Shizuku`). `nav_order` sets its place in the menu.
-3. Upload or push the file. The site rebuilds by itself in a minute or two.
+1. [Termux basics for new users](https://buggypather.github.io/Tuts/termux-scripts/termux-basics.html)
+2. [Customizing bash in Termux](https://buggypather.github.io/Tuts/termux-scripts/customize-bash.html)
+3. [Reading and saving man pages](https://buggypather.github.io/Tuts/termux-scripts/man-pages.html): including saving the docs for every installed package at once.
+4. [SSH into your phone from your PC](https://buggypather.github.io/Tuts/termux-scripts/ssh-into-your-phone.html)
+5. [Git and GitHub from Termux](https://buggypather.github.io/Tuts/termux-scripts/git-and-github.html)
+6. [How to start Shizuku when Wireless debugging is active](https://buggypather.github.io/Tuts/termux-scripts/start-shizuku.html)
 
-To start a new section, copy one of the section `index.md` files (for example `android/index.md`) into a new folder, change its `title` and `nav_order`, and use that title as `parent` in its articles.
+## Shizuku
 
-To offer a file for download, put it in the section's `downloads/` folder and link to it, as `termux-scripts/start-shizuku.md` does.
+1. [What Shizuku is and why apps use it](https://buggypather.github.io/Tuts/shizuku/what-is-shizuku.html)
 
-## Preview on your computer (optional)
+## About this repo
 
-Install Ruby, then in this folder run `bundle install` and `bundle exec jekyll serve`, and open http://localhost:4000/YOUR-REPO-NAME/.
+The guides are Markdown files, one folder per section. GitHub Pages builds them into the site with the Just the Docs theme. Licensed under the Apache License 2.0 (see LICENSE).
