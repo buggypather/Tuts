@@ -34,6 +34,10 @@ Practical guides on databases, Termux, Android and Shizuku, written while learni
 
 1. [What Shizuku is and why apps use it](https://buggypather.github.io/Tuts/shizuku/what-is-shizuku.html)
 
+## Operating systems
+
+1. [Writing an operating system: C++, Rust, or something else?](https://buggypather.github.io/Tuts/operating-systems/os-language-choice.html)
+
 ## About this repo
 
 The guides are Markdown files, one folder per section. GitHub Pages builds them into the site with the Just the Docs theme. Licensed under the Apache License 2.0 (see LICENSE).
