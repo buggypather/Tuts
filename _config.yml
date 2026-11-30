@@ -1,0 +1,35 @@
+# Site settings. Change the title and description to your own.
+title: Tuts
+description: Guides on databases, Termux and Android.
+# If the repository is named YOUR-USERNAME.github.io, set baseurl to ""
+# Otherwise set it to "/" plus the repository name, for example "/articles"
+baseurl: "/Tuts"
+url: "https://buggypather.github.io"
+
+# Theme: Just the Docs, loaded straight from GitHub
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-seo-tag
+
+# Sidebar and search
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+color_scheme: light   # or "dark"
+
+# Every page uses the theme's layout
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Files in the repository that are not pages on the site
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
