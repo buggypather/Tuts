@@ -1,0 +1,9 @@
+// Show the search box at the top of every page on phones too.
+// By default the theme hides it inside the menu on small screens.
+.side-bar + .main .main-header {
+  display: block;
+
+  @include mq(md) {
+    display: flex;
+  }
+}
