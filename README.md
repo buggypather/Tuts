@@ -45,3 +45,4 @@ The guides are Markdown files, one folder per section. GitHub Pages builds them 
 ## Free books
 
 1. [Computers from the Ground Up, Part 1: History and binary](https://buggypather.github.io/Tuts/books/computers-from-the-ground-up.html): a printable, pencil-and-paper book (66 pages, CC0). [Direct PDF download](https://github.com/buggypather/Tuts/raw/main/books/downloads/computers-from-the-ground-up-part1.pdf).
+2. [Cheat sheets: hexadecimal, octal, ASCII, UTF-8](https://buggypather.github.io/Tuts/books/cheat-sheets.html): printable reference sheets (CC0). [Files on GitHub](https://github.com/buggypather/Tuts/tree/main/books/downloads).
