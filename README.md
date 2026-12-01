@@ -41,3 +41,7 @@ Practical guides on databases, Termux, Android and Shizuku, written while learni
 ## About this repo
 
 The guides are Markdown files, one folder per section. GitHub Pages builds them into the site with the Just the Docs theme. Licensed under the Apache License 2.0 (see LICENSE).
+
+## Free books
+
+1. [Computers from the Ground Up, Part 1: History and binary](https://buggypather.github.io/Tuts/books/computers-from-the-ground-up.html): a printable, pencil-and-paper book (66 pages, CC0). [Direct PDF download](https://github.com/buggypather/Tuts/raw/main/books/downloads/computers-from-the-ground-up-part1.pdf).
