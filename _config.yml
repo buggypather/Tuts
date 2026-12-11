@@ -1,10 +1,10 @@
 # Site settings. Change the title and description to your own.
 title: Tuts
 description: Guides on databases, Termux and Android.
-# If the repository is named YOUR-USERNAME.github.io, set baseurl to ""
-# Otherwise set it to "/" plus the repository name, for example "/articles"
-baseurl: "/Tuts"
-url: "https://buggypather.github.io"
+# The site is served at its own domain, bgap.me (see the CNAME file),
+# so it lives at the root and baseurl is empty.
+baseurl: ""
+url: "https://bgap.me"
 
 # Theme: Just the Docs, loaded straight from GitHub
 remote_theme: just-the-docs/just-the-docs@v0.12.0
